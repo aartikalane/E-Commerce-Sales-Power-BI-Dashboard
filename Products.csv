@@ -1,0 +1,501 @@
+Product_ID,Product_Name,Category,Sub_Category,Price,Cost
+P0001,Product 1,Fashion,Clothing,1207.8,902.95
+P0002,Product 2,Home & Kitchen,Decor,1505.37,751.8
+P0003,Product 3,Sports,Outdoor,1034.68,687.12
+P0004,Product 4,Electronics,Accessories,1915.52,1388.84
+P0005,Product 5,Electronics,Accessories,726.81,304.03
+P0006,Product 6,Home & Kitchen,Decor,894.17,574.69
+P0007,Product 7,Sports,Fitness,703.18,545.41
+P0008,Product 8,Sports,Fitness,1471.21,761.42
+P0009,Product 9,Fashion,Watches,294.89,179.3
+P0010,Product 10,Beauty,Skincare,264.44,190.06
+P0011,Product 11,Home & Kitchen,Decor,1992.65,1583.93
+P0012,Product 12,Sports,Fitness,1793.85,1402.83
+P0013,Product 13,Sports,Fitness,494.28,231.41
+P0014,Product 14,Electronics,Smartphone,875.44,600.82
+P0015,Product 15,Fashion,Shoes,1806.27,1276.17
+P0016,Product 16,Fashion,Watches,522.68,308.65
+P0017,Product 17,Electronics,Accessories,280.16,171.97
+P0018,Product 18,Sports,Fitness,1593.13,849.33
+P0019,Product 19,Fashion,Watches,1535.01,982.82
+P0020,Product 20,Home & Kitchen,Furniture,1821.23,1269.74
+P0021,Product 21,Sports,Outdoor,1618.81,792.28
+P0022,Product 22,Electronics,Laptop,184.48,80.37
+P0023,Product 23,Beauty,Skincare,1491.79,666
+P0024,Product 24,Home & Kitchen,Appliances,1708.13,1335.12
+P0025,Product 25,Beauty,Skincare,628.49,399.73
+P0026,Product 26,Fashion,Shoes,1959.9,1034.55
+P0027,Product 27,Home & Kitchen,Decor,1868.51,841.81
+P0028,Product 28,Beauty,Skincare,222.11,89.66
+P0029,Product 29,Sports,Outdoor,297.95,231.55
+P0030,Product 30,Fashion,Shoes,1363.16,625.65
+P0031,Product 31,Home & Kitchen,Appliances,1496.65,1107
+P0032,Product 32,Electronics,Accessories,647.08,388.86
+P0033,Product 33,Electronics,Laptop,1993.73,1360.94
+P0034,Product 34,Sports,Fitness,995.1,678.32
+P0035,Product 35,Sports,Fitness,1962.47,1046.5
+P0036,Product 36,Fashion,Watches,1869.52,916.12
+P0037,Product 37,Electronics,Smartphone,1714.99,1184.99
+P0038,Product 38,Home & Kitchen,Decor,1825.63,846.5
+P0039,Product 39,Electronics,Accessories,790.65,449.86
+P0040,Product 40,Sports,Outdoor,1517.85,844.57
+P0041,Product 41,Beauty,Makeup,571.9,439.92
+P0042,Product 42,Beauty,Makeup,203.67,107.82
+P0043,Product 43,Beauty,Skincare,1701.12,1163.29
+P0044,Product 44,Sports,Fitness,1158.54,668.19
+P0045,Product 45,Sports,Outdoor,1795.46,868.83
+P0046,Product 46,Fashion,Watches,1305.96,711.6
+P0047,Product 47,Beauty,Skincare,1359.85,1081.62
+P0048,Product 48,Fashion,Shoes,1901.29,1085.34
+P0049,Product 49,Fashion,Clothing,201.13,158.83
+P0050,Product 50,Fashion,Clothing,243.52,147.62
+P0051,Product 51,Home & Kitchen,Decor,873.3,401.22
+P0052,Product 52,Sports,Fitness,77.65,38.54
+P0053,Product 53,Sports,Outdoor,1379.09,1078.2
+P0054,Product 54,Sports,Fitness,1557.68,1161.96
+P0055,Product 55,Sports,Outdoor,1268.34,733.16
+P0056,Product 56,Electronics,Smartphone,242.09,108.65
+P0057,Product 57,Beauty,Skincare,55.82,35.12
+P0058,Product 58,Beauty,Makeup,554.71,387.27
+P0059,Product 59,Beauty,Skincare,774.08,619.25
+P0060,Product 60,Sports,Outdoor,1147.13,504.48
+P0061,Product 61,Electronics,Accessories,1818.67,1305.97
+P0062,Product 62,Fashion,Shoes,1627.61,663.9
+P0063,Product 63,Beauty,Makeup,137.22,100.84
+P0064,Product 64,Beauty,Skincare,1509.48,729.06
+P0065,Product 65,Electronics,Smartphone,1725.39,1169.96
+P0066,Product 66,Electronics,Accessories,899.99,473.14
+P0067,Product 67,Electronics,Smartphone,1154.41,763.13
+P0068,Product 68,Electronics,Accessories,520.95,365.3
+P0069,Product 69,Electronics,Smartphone,1017.24,554.83
+P0070,Product 70,Beauty,Skincare,851.87,662.83
+P0071,Product 71,Electronics,Smartphone,608.19,473.47
+P0072,Product 72,Beauty,Makeup,1321.72,763.91
+P0073,Product 73,Beauty,Makeup,1393.25,848.58
+P0074,Product 74,Home & Kitchen,Decor,1081.04,523.15
+P0075,Product 75,Electronics,Accessories,1641.33,812.2
+P0076,Product 76,Fashion,Clothing,606.42,444.54
+P0077,Product 77,Fashion,Watches,1108.62,705.87
+P0078,Product 78,Home & Kitchen,Appliances,1460.92,830.98
+P0079,Product 79,Beauty,Makeup,528.74,348.92
+P0080,Product 80,Fashion,Shoes,917.57,713.77
+P0081,Product 81,Sports,Fitness,1076.45,460.96
+P0082,Product 82,Home & Kitchen,Decor,1396.64,666.27
+P0083,Product 83,Home & Kitchen,Decor,1318.06,959.82
+P0084,Product 84,Beauty,Skincare,845.18,389.96
+P0085,Product 85,Sports,Outdoor,61.56,39.49
+P0086,Product 86,Electronics,Laptop,258,114.55
+P0087,Product 87,Beauty,Makeup,141.26,92.68
+P0088,Product 88,Home & Kitchen,Furniture,1558.36,714.56
+P0089,Product 89,Fashion,Shoes,29.63,16.32
+P0090,Product 90,Fashion,Shoes,1904.05,1357.77
+P0091,Product 91,Electronics,Smartphone,1057.69,793.48
+P0092,Product 92,Beauty,Makeup,200.13,107.98
+P0093,Product 93,Beauty,Makeup,1107.57,712.15
+P0094,Product 94,Electronics,Smartphone,642.81,450.45
+P0095,Product 95,Fashion,Shoes,1614.11,1083.27
+P0096,Product 96,Beauty,Makeup,958.96,432.52
+P0097,Product 97,Electronics,Accessories,1032,476.99
+P0098,Product 98,Fashion,Clothing,763.81,530.21
+P0099,Product 99,Electronics,Accessories,1282,702.61
+P0100,Product 100,Fashion,Watches,1221.32,833.81
+P0101,Product 101,Fashion,Shoes,1972.63,1419.09
+P0102,Product 102,Beauty,Makeup,558.89,319.19
+P0103,Product 103,Fashion,Shoes,1274.91,554.3
+P0104,Product 104,Home & Kitchen,Furniture,1543.45,1139.22
+P0105,Product 105,Electronics,Smartphone,1462.61,1137.83
+P0106,Product 106,Fashion,Watches,124.25,86.65
+P0107,Product 107,Beauty,Makeup,1618.61,654.37
+P0108,Product 108,Sports,Fitness,964.52,584.5
+P0109,Product 109,Beauty,Skincare,816.89,528.13
+P0110,Product 110,Electronics,Accessories,855.71,525.17
+P0111,Product 111,Home & Kitchen,Appliances,1988.5,1321.3
+P0112,Product 112,Beauty,Skincare,1218.67,957.7
+P0113,Product 113,Beauty,Skincare,357.88,195.7
+P0114,Product 114,Fashion,Watches,713.05,299.74
+P0115,Product 115,Sports,Outdoor,349.26,275.18
+P0116,Product 116,Home & Kitchen,Decor,507.03,312.15
+P0117,Product 117,Electronics,Laptop,605.36,313.22
+P0118,Product 118,Fashion,Clothing,1478.67,927.92
+P0119,Product 119,Fashion,Shoes,1858.93,1456.76
+P0120,Product 120,Beauty,Skincare,1871.47,1416.7
+P0121,Product 121,Sports,Fitness,717.93,463.94
+P0122,Product 122,Home & Kitchen,Furniture,714.25,287.17
+P0123,Product 123,Fashion,Shoes,715.52,315.21
+P0124,Product 124,Sports,Fitness,178.64,108.21
+P0125,Product 125,Fashion,Shoes,256.45,152.58
+P0126,Product 126,Fashion,Watches,507.77,298.71
+P0127,Product 127,Home & Kitchen,Furniture,735.35,556.57
+P0128,Product 128,Beauty,Makeup,226.3,130.22
+P0129,Product 129,Sports,Fitness,288.35,201.51
+P0130,Product 130,Electronics,Laptop,1768.32,1208.98
+P0131,Product 131,Electronics,Smartphone,576.95,261.63
+P0132,Product 132,Sports,Outdoor,1802.99,836.81
+P0133,Product 133,Fashion,Shoes,1919.8,1522.73
+P0134,Product 134,Electronics,Laptop,983.24,588.2
+P0135,Product 135,Fashion,Shoes,1504.67,1071.53
+P0136,Product 136,Sports,Outdoor,271.52,212.62
+P0137,Product 137,Electronics,Smartphone,319.53,191.72
+P0138,Product 138,Fashion,Clothing,1359.84,730.04
+P0139,Product 139,Beauty,Skincare,874.31,450.96
+P0140,Product 140,Sports,Fitness,1524.19,760.72
+P0141,Product 141,Fashion,Watches,1027.37,513.47
+P0142,Product 142,Electronics,Laptop,1988.57,992.18
+P0143,Product 143,Sports,Fitness,953.05,679.61
+P0144,Product 144,Electronics,Accessories,1463.61,943.21
+P0145,Product 145,Fashion,Watches,1261.53,579.66
+P0146,Product 146,Electronics,Smartphone,808.55,411.99
+P0147,Product 147,Fashion,Clothing,858.34,554.99
+P0148,Product 148,Electronics,Smartphone,766.9,467.8
+P0149,Product 149,Fashion,Clothing,678.99,401.74
+P0150,Product 150,Beauty,Makeup,1291.31,673.7
+P0151,Product 151,Home & Kitchen,Furniture,568.31,307.12
+P0152,Product 152,Sports,Fitness,646.48,270.89
+P0153,Product 153,Electronics,Smartphone,113.74,79.38
+P0154,Product 154,Fashion,Shoes,949.4,724.77
+P0155,Product 155,Electronics,Laptop,377.83,294.45
+P0156,Product 156,Home & Kitchen,Furniture,615.67,270.13
+P0157,Product 157,Electronics,Accessories,1108.02,825.24
+P0158,Product 158,Home & Kitchen,Furniture,1485.17,808.76
+P0159,Product 159,Beauty,Makeup,484.12,247.08
+P0160,Product 160,Beauty,Makeup,183.59,81.25
+P0161,Product 161,Beauty,Skincare,91.67,72.17
+P0162,Product 162,Fashion,Clothing,1412.27,1087.73
+P0163,Product 163,Electronics,Accessories,1241.83,646.48
+P0164,Product 164,Sports,Fitness,1071.78,494.59
+P0165,Product 165,Fashion,Clothing,842.24,576.63
+P0166,Product 166,Beauty,Makeup,1790.88,1037.62
+P0167,Product 167,Electronics,Laptop,144.74,82.15
+P0168,Product 168,Beauty,Skincare,342.2,174.41
+P0169,Product 169,Fashion,Shoes,100.44,62.92
+P0170,Product 170,Fashion,Watches,1630.92,975.31
+P0171,Product 171,Beauty,Skincare,339.38,237.66
+P0172,Product 172,Sports,Outdoor,807.69,410.79
+P0173,Product 173,Fashion,Clothing,328.41,159.98
+P0174,Product 174,Electronics,Accessories,916.33,625.95
+P0175,Product 175,Beauty,Makeup,613.79,299.61
+P0176,Product 176,Home & Kitchen,Decor,247.02,120.93
+P0177,Product 177,Beauty,Skincare,590.77,387.45
+P0178,Product 178,Home & Kitchen,Appliances,548.17,392.63
+P0179,Product 179,Fashion,Clothing,1073.84,430.14
+P0180,Product 180,Home & Kitchen,Decor,1214.27,664.99
+P0181,Product 181,Electronics,Accessories,1769.13,894.5
+P0182,Product 182,Fashion,Shoes,1797.69,931.13
+P0183,Product 183,Electronics,Accessories,1633.69,1191.9
+P0184,Product 184,Fashion,Watches,1930.8,908.82
+P0185,Product 185,Electronics,Accessories,1318.06,984.84
+P0186,Product 186,Beauty,Skincare,1447.98,977.74
+P0187,Product 187,Home & Kitchen,Decor,1272.27,789.25
+P0188,Product 188,Sports,Fitness,655.28,315.56
+P0189,Product 189,Sports,Fitness,897.65,621.11
+P0190,Product 190,Sports,Outdoor,305.19,180.55
+P0191,Product 191,Sports,Fitness,924.19,671.18
+P0192,Product 192,Fashion,Clothing,1143.62,888.98
+P0193,Product 193,Fashion,Watches,571.27,299.38
+P0194,Product 194,Fashion,Shoes,1377.86,654.68
+P0195,Product 195,Fashion,Clothing,858.53,499.67
+P0196,Product 196,Sports,Fitness,1451.37,660.25
+P0197,Product 197,Electronics,Accessories,208.46,115.4
+P0198,Product 198,Electronics,Smartphone,1529.26,1005.94
+P0199,Product 199,Electronics,Smartphone,504.2,218.54
+P0200,Product 200,Fashion,Watches,1203.28,862.7
+P0201,Product 201,Electronics,Smartphone,1089.32,792.26
+P0202,Product 202,Electronics,Smartphone,287.07,202.06
+P0203,Product 203,Sports,Fitness,621.7,367.77
+P0204,Product 204,Fashion,Clothing,1091.62,553.43
+P0205,Product 205,Beauty,Skincare,52.2,21.81
+P0206,Product 206,Beauty,Makeup,214.11,161.56
+P0207,Product 207,Sports,Fitness,12.41,6.08
+P0208,Product 208,Fashion,Shoes,776.91,420.56
+P0209,Product 209,Home & Kitchen,Appliances,1844.16,1242.53
+P0210,Product 210,Electronics,Laptop,347.42,154.27
+P0211,Product 211,Electronics,Laptop,721.04,465.99
+P0212,Product 212,Electronics,Laptop,1847.41,1418.72
+P0213,Product 213,Electronics,Accessories,310.69,177.54
+P0214,Product 214,Home & Kitchen,Decor,370.92,211.46
+P0215,Product 215,Home & Kitchen,Decor,1636.95,882.9
+P0216,Product 216,Electronics,Laptop,1833.31,1218.59
+P0217,Product 217,Home & Kitchen,Decor,1599.38,1144.42
+P0218,Product 218,Fashion,Watches,301.71,138.52
+P0219,Product 219,Sports,Outdoor,1631.15,726.3
+P0220,Product 220,Sports,Outdoor,297.89,157.65
+P0221,Product 221,Fashion,Clothing,1537.4,831.8
+P0222,Product 222,Sports,Outdoor,967.76,763.7
+P0223,Product 223,Beauty,Makeup,285.06,221.67
+P0224,Product 224,Fashion,Shoes,843.13,504.9
+P0225,Product 225,Beauty,Makeup,1069.62,779.28
+P0226,Product 226,Sports,Fitness,1166.12,663.21
+P0227,Product 227,Beauty,Skincare,1409.16,696.23
+P0228,Product 228,Electronics,Smartphone,1987.87,808.79
+P0229,Product 229,Beauty,Makeup,1915.66,1471.92
+P0230,Product 230,Electronics,Laptop,728.11,538.61
+P0231,Product 231,Fashion,Shoes,926.17,679.9
+P0232,Product 232,Beauty,Makeup,492.57,360.13
+P0233,Product 233,Electronics,Accessories,284.22,223.06
+P0234,Product 234,Fashion,Shoes,1468.83,996.53
+P0235,Product 235,Sports,Outdoor,117.63,52.04
+P0236,Product 236,Beauty,Skincare,958.88,611.35
+P0237,Product 237,Fashion,Clothing,302.3,138
+P0238,Product 238,Fashion,Clothing,34.83,25.51
+P0239,Product 239,Sports,Fitness,1533.18,901.37
+P0240,Product 240,Fashion,Watches,1059.63,825.99
+P0241,Product 241,Sports,Outdoor,1447.89,836.29
+P0242,Product 242,Electronics,Laptop,231.42,98.12
+P0243,Product 243,Electronics,Accessories,1504.75,904.83
+P0244,Product 244,Electronics,Laptop,1667.03,1120.18
+P0245,Product 245,Sports,Outdoor,1839.11,1104.84
+P0246,Product 246,Fashion,Shoes,1863.59,948.07
+P0247,Product 247,Electronics,Accessories,761.34,594.17
+P0248,Product 248,Fashion,Shoes,1241.9,605.5
+P0249,Product 249,Fashion,Watches,1952.21,1253.38
+P0250,Product 250,Electronics,Accessories,942.19,494.91
+P0251,Product 251,Sports,Outdoor,338,243.81
+P0252,Product 252,Sports,Fitness,547.14,241.7
+P0253,Product 253,Home & Kitchen,Decor,1559.81,833.23
+P0254,Product 254,Fashion,Shoes,333.89,147.77
+P0255,Product 255,Fashion,Watches,31.84,24.32
+P0256,Product 256,Fashion,Watches,411.43,317.49
+P0257,Product 257,Fashion,Shoes,179.23,112.57
+P0258,Product 258,Electronics,Accessories,1973.12,1171.09
+P0259,Product 259,Electronics,Laptop,195.49,102.33
+P0260,Product 260,Home & Kitchen,Furniture,1917.89,1150.9
+P0261,Product 261,Home & Kitchen,Furniture,1454.12,1148.09
+P0262,Product 262,Electronics,Laptop,820.5,571.54
+P0263,Product 263,Electronics,Accessories,1616.91,743.9
+P0264,Product 264,Beauty,Makeup,959.14,716.98
+P0265,Product 265,Electronics,Laptop,330.83,222.63
+P0266,Product 266,Electronics,Accessories,195.65,134.49
+P0267,Product 267,Fashion,Watches,1311.9,928.21
+P0268,Product 268,Fashion,Watches,1037.44,717.38
+P0269,Product 269,Beauty,Makeup,900.49,407.45
+P0270,Product 270,Home & Kitchen,Furniture,1250.71,970.62
+P0271,Product 271,Electronics,Accessories,1550.61,860.67
+P0272,Product 272,Fashion,Watches,1217.69,953.7
+P0273,Product 273,Beauty,Makeup,203.84,82.75
+P0274,Product 274,Home & Kitchen,Decor,1736.39,1248.38
+P0275,Product 275,Electronics,Laptop,197.29,103.67
+P0276,Product 276,Home & Kitchen,Appliances,145.64,91.84
+P0277,Product 277,Home & Kitchen,Appliances,151.56,103.71
+P0278,Product 278,Sports,Outdoor,1972.43,1560.97
+P0279,Product 279,Sports,Fitness,1880.26,1482.91
+P0280,Product 280,Sports,Fitness,733.31,377.4
+P0281,Product 281,Sports,Fitness,887.25,536.78
+P0282,Product 282,Beauty,Makeup,753.63,507.1
+P0283,Product 283,Beauty,Makeup,533.03,399.89
+P0284,Product 284,Electronics,Accessories,1955.09,826.66
+P0285,Product 285,Fashion,Watches,1644.26,662.93
+P0286,Product 286,Electronics,Laptop,757.89,476
+P0287,Product 287,Electronics,Smartphone,782.56,457.73
+P0288,Product 288,Electronics,Laptop,937.1,615.67
+P0289,Product 289,Sports,Fitness,180.79,125.24
+P0290,Product 290,Sports,Outdoor,406.95,216.29
+P0291,Product 291,Home & Kitchen,Furniture,1992.91,1184.82
+P0292,Product 292,Sports,Fitness,563.97,234.22
+P0293,Product 293,Fashion,Shoes,299.57,145.41
+P0294,Product 294,Beauty,Skincare,1975.74,1402.15
+P0295,Product 295,Electronics,Laptop,1581.22,1251.42
+P0296,Product 296,Fashion,Clothing,430.87,176.3
+P0297,Product 297,Sports,Outdoor,511.62,240.69
+P0298,Product 298,Fashion,Clothing,555.07,240.17
+P0299,Product 299,Sports,Outdoor,1054.31,704.13
+P0300,Product 300,Home & Kitchen,Appliances,1662.79,726.6
+P0301,Product 301,Sports,Outdoor,1927.1,999.71
+P0302,Product 302,Fashion,Shoes,1884.46,1116.83
+P0303,Product 303,Beauty,Skincare,1931.52,1110.07
+P0304,Product 304,Beauty,Makeup,1647.8,1028.83
+P0305,Product 305,Beauty,Skincare,164.84,109.98
+P0306,Product 306,Beauty,Skincare,654.23,519.82
+P0307,Product 307,Home & Kitchen,Appliances,309.51,180.59
+P0308,Product 308,Fashion,Shoes,1729.96,770.6
+P0309,Product 309,Sports,Outdoor,1046.18,420.01
+P0310,Product 310,Sports,Fitness,1272.24,834.04
+P0311,Product 311,Beauty,Skincare,82.61,57.69
+P0312,Product 312,Fashion,Shoes,1395.93,990.77
+P0313,Product 313,Beauty,Makeup,440.11,212.97
+P0314,Product 314,Fashion,Watches,1157.9,469.82
+P0315,Product 315,Home & Kitchen,Appliances,610.87,319.35
+P0316,Product 316,Electronics,Accessories,1003.27,802.23
+P0317,Product 317,Sports,Outdoor,709.94,519.16
+P0318,Product 318,Sports,Outdoor,235.63,110.82
+P0319,Product 319,Sports,Outdoor,362.02,230.95
+P0320,Product 320,Beauty,Makeup,769.31,567.78
+P0321,Product 321,Sports,Outdoor,1407.16,1090.78
+P0322,Product 322,Electronics,Smartphone,1613.82,712.54
+P0323,Product 323,Electronics,Accessories,1865.67,823.64
+P0324,Product 324,Beauty,Skincare,1270.72,764.14
+P0325,Product 325,Electronics,Accessories,586.91,333.52
+P0326,Product 326,Fashion,Shoes,1107.66,493.8
+P0327,Product 327,Sports,Fitness,707.72,507.79
+P0328,Product 328,Sports,Outdoor,1816.91,1195.42
+P0329,Product 329,Sports,Fitness,1879.84,1340.1
+P0330,Product 330,Beauty,Makeup,542.54,359.96
+P0331,Product 331,Home & Kitchen,Furniture,1349.87,542.19
+P0332,Product 332,Sports,Fitness,40.9,18.87
+P0333,Product 333,Home & Kitchen,Decor,1641.87,1050.76
+P0334,Product 334,Home & Kitchen,Appliances,1918.73,1529.48
+P0335,Product 335,Fashion,Watches,1947.25,928.96
+P0336,Product 336,Sports,Fitness,1604.65,1012.76
+P0337,Product 337,Fashion,Watches,786.92,543.95
+P0338,Product 338,Sports,Outdoor,1039.38,597.6
+P0339,Product 339,Electronics,Accessories,1604.33,965.33
+P0340,Product 340,Beauty,Makeup,1687.63,1098.52
+P0341,Product 341,Home & Kitchen,Decor,326.52,172.72
+P0342,Product 342,Electronics,Smartphone,61.02,24.69
+P0343,Product 343,Beauty,Skincare,65.36,44.64
+P0344,Product 344,Electronics,Accessories,770.99,537.33
+P0345,Product 345,Fashion,Shoes,1272.58,904.85
+P0346,Product 346,Fashion,Clothing,1308.52,639.48
+P0347,Product 347,Fashion,Watches,1682.51,1161.82
+P0348,Product 348,Sports,Outdoor,1321.92,674.16
+P0349,Product 349,Fashion,Watches,56.05,44.5
+P0350,Product 350,Electronics,Smartphone,923.66,589.63
+P0351,Product 351,Electronics,Smartphone,572.1,433.56
+P0352,Product 352,Electronics,Smartphone,993.55,541.05
+P0353,Product 353,Fashion,Shoes,210.34,151.06
+P0354,Product 354,Sports,Fitness,978.17,636.08
+P0355,Product 355,Fashion,Watches,845.62,639.19
+P0356,Product 356,Sports,Fitness,367.81,148.62
+P0357,Product 357,Fashion,Watches,1138.91,731.93
+P0358,Product 358,Electronics,Smartphone,1952.07,1556.77
+P0359,Product 359,Sports,Fitness,325.19,226.55
+P0360,Product 360,Electronics,Smartphone,1216.16,747.19
+P0361,Product 361,Beauty,Skincare,440.45,240.47
+P0362,Product 362,Fashion,Clothing,661.8,322.9
+P0363,Product 363,Fashion,Shoes,554.6,266.04
+P0364,Product 364,Electronics,Laptop,1419.09,937.69
+P0365,Product 365,Sports,Outdoor,877.76,683.37
+P0366,Product 366,Fashion,Shoes,354.19,239.02
+P0367,Product 367,Home & Kitchen,Furniture,214.76,154.04
+P0368,Product 368,Beauty,Makeup,339.65,163.82
+P0369,Product 369,Sports,Outdoor,1766.89,1006.23
+P0370,Product 370,Home & Kitchen,Furniture,1249.59,803.38
+P0371,Product 371,Sports,Fitness,1138.61,625.76
+P0372,Product 372,Electronics,Laptop,342.83,141.76
+P0373,Product 373,Beauty,Makeup,1177.87,609.42
+P0374,Product 374,Beauty,Makeup,802.63,357.86
+P0375,Product 375,Home & Kitchen,Furniture,1583.88,860.2
+P0376,Product 376,Electronics,Smartphone,1317.34,722.94
+P0377,Product 377,Home & Kitchen,Appliances,29.17,19.7
+P0378,Product 378,Home & Kitchen,Appliances,936.1,672.21
+P0379,Product 379,Fashion,Watches,141.81,72.81
+P0380,Product 380,Fashion,Watches,442.75,276.45
+P0381,Product 381,Beauty,Skincare,1152.16,758.71
+P0382,Product 382,Sports,Outdoor,1628.66,780.55
+P0383,Product 383,Electronics,Laptop,1002.32,797.95
+P0384,Product 384,Sports,Fitness,256.94,120.37
+P0385,Product 385,Home & Kitchen,Decor,771.89,486.73
+P0386,Product 386,Home & Kitchen,Appliances,1290.9,958.42
+P0387,Product 387,Electronics,Laptop,575.89,424.23
+P0388,Product 388,Sports,Fitness,1792.7,1375.38
+P0389,Product 389,Electronics,Laptop,1293.1,553.16
+P0390,Product 390,Electronics,Laptop,1449.27,738.94
+P0391,Product 391,Home & Kitchen,Furniture,168.74,119.78
+P0392,Product 392,Sports,Fitness,792.72,537.93
+P0393,Product 393,Sports,Outdoor,1698.86,1336.77
+P0394,Product 394,Electronics,Laptop,1876.03,827.51
+P0395,Product 395,Fashion,Clothing,1652.66,752.78
+P0396,Product 396,Home & Kitchen,Decor,1451.26,711.9
+P0397,Product 397,Electronics,Smartphone,1450.97,1051.83
+P0398,Product 398,Beauty,Skincare,1868.88,1396.44
+P0399,Product 399,Home & Kitchen,Appliances,230.5,179.53
+P0400,Product 400,Electronics,Laptop,665.36,429.22
+P0401,Product 401,Sports,Outdoor,1400.34,1078.18
+P0402,Product 402,Beauty,Makeup,248.6,131.19
+P0403,Product 403,Fashion,Watches,1776.72,1397.1
+P0404,Product 404,Sports,Outdoor,1339.79,815.54
+P0405,Product 405,Fashion,Watches,961.07,572.84
+P0406,Product 406,Home & Kitchen,Furniture,1547.56,917.83
+P0407,Product 407,Electronics,Laptop,1534.74,1050.61
+P0408,Product 408,Home & Kitchen,Decor,1672.73,831.26
+P0409,Product 409,Fashion,Watches,165.25,130.33
+P0410,Product 410,Electronics,Smartphone,36.12,17.57
+P0411,Product 411,Sports,Fitness,980.41,525.68
+P0412,Product 412,Beauty,Makeup,1523.37,799.36
+P0413,Product 413,Sports,Fitness,1697.14,750.58
+P0414,Product 414,Fashion,Clothing,1834.23,1016.59
+P0415,Product 415,Sports,Fitness,1562.24,742.35
+P0416,Product 416,Home & Kitchen,Furniture,336.75,176.07
+P0417,Product 417,Beauty,Skincare,303.11,227.48
+P0418,Product 418,Electronics,Smartphone,43.01,25.13
+P0419,Product 419,Home & Kitchen,Appliances,957.72,586.46
+P0420,Product 420,Home & Kitchen,Furniture,245.47,152.22
+P0421,Product 421,Home & Kitchen,Furniture,432.01,241.39
+P0422,Product 422,Sports,Outdoor,115.78,58.94
+P0423,Product 423,Electronics,Smartphone,1300.76,901.17
+P0424,Product 424,Sports,Fitness,595.07,333.88
+P0425,Product 425,Beauty,Makeup,1063.83,635.58
+P0426,Product 426,Sports,Fitness,1365.51,899.24
+P0427,Product 427,Electronics,Smartphone,239.22,181.33
+P0428,Product 428,Beauty,Makeup,485.15,297.33
+P0429,Product 429,Home & Kitchen,Appliances,1766.37,1200.79
+P0430,Product 430,Sports,Outdoor,791.84,386.38
+P0431,Product 431,Home & Kitchen,Furniture,419.35,299.54
+P0432,Product 432,Home & Kitchen,Decor,583.11,372.33
+P0433,Product 433,Electronics,Smartphone,378.31,288.69
+P0434,Product 434,Beauty,Makeup,1480.79,1097.3
+P0435,Product 435,Fashion,Clothing,637.07,272.53
+P0436,Product 436,Fashion,Shoes,1800.74,822.46
+P0437,Product 437,Electronics,Accessories,954.46,509.32
+P0438,Product 438,Fashion,Shoes,1763.7,825.92
+P0439,Product 439,Electronics,Accessories,710.77,419.02
+P0440,Product 440,Electronics,Laptop,1747.7,1029.44
+P0441,Product 441,Electronics,Smartphone,1138.86,906.72
+P0442,Product 442,Fashion,Watches,1011.26,709.9
+P0443,Product 443,Electronics,Smartphone,616.16,427.91
+P0444,Product 444,Sports,Outdoor,1472.28,1171.81
+P0445,Product 445,Home & Kitchen,Decor,978.12,533.78
+P0446,Product 446,Electronics,Laptop,609.26,325.04
+P0447,Product 447,Beauty,Makeup,234.39,158.05
+P0448,Product 448,Electronics,Smartphone,1957.49,1453.45
+P0449,Product 449,Fashion,Shoes,1000.69,498.09
+P0450,Product 450,Sports,Outdoor,420.55,183.24
+P0451,Product 451,Sports,Fitness,1931.25,1450.09
+P0452,Product 452,Beauty,Makeup,1974.79,1481.96
+P0453,Product 453,Fashion,Shoes,1821.55,982.8
+P0454,Product 454,Home & Kitchen,Furniture,1182.4,920.03
+P0455,Product 455,Home & Kitchen,Furniture,389.24,245.92
+P0456,Product 456,Home & Kitchen,Decor,254.69,182.9
+P0457,Product 457,Beauty,Makeup,583.93,460.01
+P0458,Product 458,Sports,Fitness,937.97,431.55
+P0459,Product 459,Home & Kitchen,Decor,1120.7,521.17
+P0460,Product 460,Sports,Outdoor,138.59,71.77
+P0461,Product 461,Sports,Fitness,442.48,323.09
+P0462,Product 462,Electronics,Smartphone,981.85,394.74
+P0463,Product 463,Home & Kitchen,Decor,1669.88,701.28
+P0464,Product 464,Fashion,Shoes,1758.66,1255.87
+P0465,Product 465,Beauty,Skincare,1907.83,1307.4
+P0466,Product 466,Fashion,Watches,401.49,254.58
+P0467,Product 467,Electronics,Laptop,445.53,262.54
+P0468,Product 468,Home & Kitchen,Appliances,1625.3,1064.28
+P0469,Product 469,Sports,Outdoor,1934.14,849.58
+P0470,Product 470,Home & Kitchen,Furniture,1198.11,562.3
+P0471,Product 471,Sports,Outdoor,1610.72,733.96
+P0472,Product 472,Fashion,Shoes,280.02,174.09
+P0473,Product 473,Home & Kitchen,Furniture,180.34,113.01
+P0474,Product 474,Sports,Fitness,758.17,568.91
+P0475,Product 475,Sports,Fitness,285.83,164.86
+P0476,Product 476,Home & Kitchen,Decor,1870.41,1281.3
+P0477,Product 477,Sports,Outdoor,861.06,489.26
+P0478,Product 478,Sports,Outdoor,65.07,40.58
+P0479,Product 479,Sports,Fitness,1514.15,978.27
+P0480,Product 480,Home & Kitchen,Appliances,1164.84,639.78
+P0481,Product 481,Beauty,Makeup,116.54,86.01
+P0482,Product 482,Fashion,Shoes,1343.46,786.09
+P0483,Product 483,Beauty,Makeup,1680,728.89
+P0484,Product 484,Home & Kitchen,Decor,223.03,142.23
+P0485,Product 485,Home & Kitchen,Decor,968.12,515.55
+P0486,Product 486,Electronics,Smartphone,1483.54,993.62
+P0487,Product 487,Electronics,Accessories,418.08,191.34
+P0488,Product 488,Sports,Fitness,454.85,304.87
+P0489,Product 489,Fashion,Shoes,1260.2,866.59
+P0490,Product 490,Electronics,Laptop,1251.09,600.87
+P0491,Product 491,Electronics,Smartphone,314.51,236.5
+P0492,Product 492,Beauty,Skincare,501.94,221.58
+P0493,Product 493,Electronics,Accessories,893.19,377.16
+P0494,Product 494,Electronics,Laptop,815.07,646.41
+P0495,Product 495,Fashion,Watches,527.94,340.58
+P0496,Product 496,Sports,Fitness,870.38,569.65
+P0497,Product 497,Fashion,Clothing,1638.91,1086.57
+P0498,Product 498,Fashion,Watches,1485.91,919.29
+P0499,Product 499,Sports,Outdoor,587.17,391.65
+P0500,Product 500,Beauty,Makeup,741.01,377.97
